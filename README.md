@@ -17,12 +17,12 @@ Traditional fraud detection relies on manual adjuster suspicion. This project re
 
 | Finding | Detail |
 |---------|--------|
-| **Strongest fraud signal** | Address change within 6 months of claim — by far the highest SHAP value |
+| **Strongest fraud signal** | Address change within 6 months of claim (by far the highest SHAP value) |
 | **Timing pattern** | Fraud peaks when accidents occur **8–15 days** after policy start - "early claim" fraud |
 | **Agent channel risk** | External agents are disproportionately linked to fraudulent claims |
 | **Age pattern** | Policyholders aged 16–25 show significantly higher fraud rates |
 | **No police report** | Claims without a police report are materially more likely to be fraudulent |
-| **Best model** | XGBoost — highest ROC-AUC with tuned threshold for fraud recall |
+| **Best model** | XGBoost- highest ROC-AUC with tuned threshold for fraud recall |
 
 ---
 
