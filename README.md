@@ -9,7 +9,7 @@ Insurance fraud costs the U.S. industry an estimated **$40 billion per year** (F
 
 Traditional fraud detection relies on manual adjuster suspicion. This project replaces gut instinct with a data driven scoring system.
 
-> **Core question:** *What combination of policyholder behaviour, policy type, and claim circumstances best predicts fraud and can we catch it before the cheque is written?*
+**Core question:** *What combination of policyholder behaviour, policy type, and claim circumstances best predicts fraud and can we catch it before the cheque is written?*
 
 ---
 
@@ -130,4 +130,3 @@ Run all cells sequentially. The notebook is self-contained — data loads automa
 
 ---
 
-*Part of a data analytics portfolio covering SQL, Python, R, Tableau, and Power BI across Healthcare, Fintech, E-commerce, Real Estate, Insurance, and Entertainment domains.*
