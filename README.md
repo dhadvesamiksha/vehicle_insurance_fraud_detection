@@ -5,7 +5,7 @@
 
 ## Business Problem
 
-Insurance fraud costs the U.S. industry an estimated **$40 billion per year** (FBI, 2023), adding **$400–$700** to every household's annual premiums. Vehicle insurance fraud — staged accidents, phantom passengers, exaggerated injuries, is one of the most common and costly forms.
+Insurance fraud costs the U.S. industry an estimated **$40 billion per year** (FBI, 2023), adding **$400–$700** to every household's annual premiums. Vehicle insurance fraud like staged accidents, phantom passengers, exaggerated injuries, is one of the most common and costly forms.
 
 Traditional fraud detection relies on manual adjuster suspicion. This project replaces gut instinct with a data driven scoring system.
 
